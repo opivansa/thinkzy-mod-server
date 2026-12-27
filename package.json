@@ -1,0 +1,12 @@
+{
+  "name": "thinkzy-mod-server",
+  "version": "1.0.0",
+  "description": "Server verifikasi aktivasi Thinkzy G5 Plus MOD (Telegram OTP + 1x per device)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
